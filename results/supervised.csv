@@ -1,0 +1,9 @@
+features,model,random_split,unseen_load_mean,unseen_load_min
+PQ,LR,74.47,55.56,0.0
+PQ,RF,100.0,61.11,50.0
+current,LR,99.8,80.84,50.0
+current,RF,100.0,71.05,50.0
+PQ+current,LR,99.8,70.67,47.4
+PQ+current,RF,100.0,54.88,50.0
+voltage,LR,100.0,98.65,94.05
+voltage,RF,100.0,82.56,50.0

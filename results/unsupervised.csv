@@ -1,0 +1,94 @@
+scenario,left_out,detector,test,n,flagged_pct
+A,-,Mahalanobis,healthy (known loads),101,2.97
+A,-,Mahalanobis,B0a,40,97.5
+A,-,Mahalanobis,B0b,44,100.0
+A,-,Mahalanobis,B4,90,100.0
+A,-,Mahalanobis,B8,90,100.0
+A,-,Mahalanobis,H-1ph,39,100.0
+A,-,Mahalanobis,B-1ph,20,100.0
+A,-,Isolation Forest,healthy (known loads),101,2.97
+A,-,Isolation Forest,B0a,40,100.0
+A,-,Isolation Forest,B0b,44,100.0
+A,-,Isolation Forest,B4,90,100.0
+A,-,Isolation Forest,B8,90,100.0
+A,-,Isolation Forest,H-1ph,39,100.0
+A,-,Isolation Forest,B-1ph,20,100.0
+A,-,One-Class SVM,healthy (known loads),101,9.9
+A,-,One-Class SVM,B0a,40,100.0
+A,-,One-Class SVM,B0b,44,100.0
+A,-,One-Class SVM,B4,90,100.0
+A,-,One-Class SVM,B8,90,100.0
+A,-,One-Class SVM,H-1ph,39,100.0
+A,-,One-Class SVM,B-1ph,20,100.0
+B,0,Mahalanobis,healthy (known loads),71,2.82
+B,0,Mahalanobis,healthy (unseen load),77,100.0
+B,0,Mahalanobis,B0a,40,100.0
+B,0,Mahalanobis,B0b,44,100.0
+B,0,Mahalanobis,B4,90,100.0
+B,0,Mahalanobis,B8,90,100.0
+B,0,Mahalanobis,H-1ph,39,100.0
+B,0,Mahalanobis,B-1ph,20,100.0
+B,0,Isolation Forest,healthy (known loads),71,0.0
+B,0,Isolation Forest,healthy (unseen load),77,100.0
+B,0,Isolation Forest,B0a,40,100.0
+B,0,Isolation Forest,B0b,44,100.0
+B,0,Isolation Forest,B4,90,100.0
+B,0,Isolation Forest,B8,90,100.0
+B,0,Isolation Forest,H-1ph,39,100.0
+B,0,Isolation Forest,B-1ph,20,100.0
+B,0,One-Class SVM,healthy (known loads),71,8.45
+B,0,One-Class SVM,healthy (unseen load),77,100.0
+B,0,One-Class SVM,B0a,40,100.0
+B,0,One-Class SVM,B0b,44,100.0
+B,0,One-Class SVM,B4,90,100.0
+B,0,One-Class SVM,B8,90,100.0
+B,0,One-Class SVM,H-1ph,39,100.0
+B,0,One-Class SVM,B-1ph,20,100.0
+B,0.4,Mahalanobis,healthy (known loads),66,4.55
+B,0.4,Mahalanobis,healthy (unseen load),89,100.0
+B,0.4,Mahalanobis,B0a,40,100.0
+B,0.4,Mahalanobis,B0b,44,100.0
+B,0.4,Mahalanobis,B4,90,100.0
+B,0.4,Mahalanobis,B8,90,100.0
+B,0.4,Mahalanobis,H-1ph,39,100.0
+B,0.4,Mahalanobis,B-1ph,20,100.0
+B,0.4,Isolation Forest,healthy (known loads),66,3.03
+B,0.4,Isolation Forest,healthy (unseen load),89,100.0
+B,0.4,Isolation Forest,B0a,40,100.0
+B,0.4,Isolation Forest,B0b,44,100.0
+B,0.4,Isolation Forest,B4,90,100.0
+B,0.4,Isolation Forest,B8,90,100.0
+B,0.4,Isolation Forest,H-1ph,39,100.0
+B,0.4,Isolation Forest,B-1ph,20,100.0
+B,0.4,One-Class SVM,healthy (known loads),66,16.67
+B,0.4,One-Class SVM,healthy (unseen load),89,100.0
+B,0.4,One-Class SVM,B0a,40,100.0
+B,0.4,One-Class SVM,B0b,44,100.0
+B,0.4,One-Class SVM,B4,90,100.0
+B,0.4,One-Class SVM,B8,90,100.0
+B,0.4,One-Class SVM,H-1ph,39,100.0
+B,0.4,One-Class SVM,B-1ph,20,100.0
+B,0.8,Mahalanobis,healthy (known loads),65,6.15
+B,0.8,Mahalanobis,healthy (unseen load),90,100.0
+B,0.8,Mahalanobis,B0a,40,100.0
+B,0.8,Mahalanobis,B0b,44,100.0
+B,0.8,Mahalanobis,B4,90,100.0
+B,0.8,Mahalanobis,B8,90,100.0
+B,0.8,Mahalanobis,H-1ph,39,100.0
+B,0.8,Mahalanobis,B-1ph,20,100.0
+B,0.8,Isolation Forest,healthy (known loads),65,3.08
+B,0.8,Isolation Forest,healthy (unseen load),90,100.0
+B,0.8,Isolation Forest,B0a,40,100.0
+B,0.8,Isolation Forest,B0b,44,100.0
+B,0.8,Isolation Forest,B4,90,100.0
+B,0.8,Isolation Forest,B8,90,100.0
+B,0.8,Isolation Forest,H-1ph,39,100.0
+B,0.8,Isolation Forest,B-1ph,20,100.0
+B,0.8,One-Class SVM,healthy (known loads),65,15.38
+B,0.8,One-Class SVM,healthy (unseen load),90,100.0
+B,0.8,One-Class SVM,B0a,40,100.0
+B,0.8,One-Class SVM,B0b,44,100.0
+B,0.8,One-Class SVM,B4,90,100.0
+B,0.8,One-Class SVM,B8,90,100.0
+B,0.8,One-Class SVM,H-1ph,39,100.0
+B,0.8,One-Class SVM,B-1ph,20,100.0
